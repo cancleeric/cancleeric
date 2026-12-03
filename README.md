@@ -19,6 +19,10 @@ AI Agent & LLM Platforms · Multi-Tenant SaaS · Enterprise Modernization
 - **多租戶 SaaS**：租戶隔離、身分權限、計費金流、管理後台與共用 API／SDK。
 - **企業系統現代化**：.NET／Blazor、FastAPI／Next.js、OAuth2／OIDC、容器化與 CI/CD。
 
+## 企業平台實務
+
+自家平台涵蓋 **LIDS**（身分與租戶權限）、**hPay**（支付交易）、**Abacus 算盤**（帳務與報表）、**Brain**（AI 服務治理）、**Aegis**（安全防護）。各系統的實作與整合驗證範圍分別說明，不以自家產品展示等同客戶成交案例。
+
 ## 精選公開作品
 
 | 專案 | 內容與技術重點 |
@@ -39,7 +43,9 @@ AI Agent & LLM Platforms · Multi-Tenant SaaS · Enterprise Modernization
 **Data & Cloud** · PostgreSQL · SQL Server · Redis · Docker · AWS · GCP  
 **Engineering** · OAuth2 / OIDC · Multi-Tenancy · CI/CD · AI-assisted Development
 
-## 合作方式
+## 職涯與合作
+
+職涯主軸為 **企業平台架構師／AI Platform Tech Lead／持續參與實作的技術總監**，關注台北／新北的全職機會。職涯經歷與聯絡請見 [LinkedIn](https://www.linkedin.com/in/%E8%8B%B1%E8%B1%AA-%E7%8E%8B-8b399a73/)。
 
 專案交付、月費技術顧問（Retainer）、AI 原生工程流程導入。適合需要 AI／LLM 平台、多租戶 SaaS 或企業系統現代化的組織。
 
