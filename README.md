@@ -39,7 +39,6 @@ AI Agent & LLM Platforms · Multi-Tenant SaaS · Enterprise Modernization
 | [NanoGrad](https://github.com/cancleeric/nanograd) | 純 Python 反向自動微分與神經網路引擎。 |
 | [EdgeKit](https://github.com/cancleeric/edgekit) | NumPy 從零實作 Canny 邊緣偵測，不依賴 OpenCV。 |
 | [Drone Monitor](https://github.com/cancleeric/drone-monitor) | CI 建置失敗監控與 GitHub Issue 自動化。 |
-| [Three Kingdoms Strategy](https://github.com/cancleeric/three-kingdoms-strategy) | TypeScript 回合制三國策略遊戲：城池、武將、領土與聯盟。 |
 
 公開程式碼展示具體實作；更多商業系統案例請見[技術與交付實績](https://cancleeric.github.io/resume/design/index-light.html)。
 
