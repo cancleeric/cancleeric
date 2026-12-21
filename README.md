@@ -21,12 +21,12 @@ AI Agent & LLM Platforms · Multi-Tenant SaaS · Enterprise Modernization
 
 ## 企業平台實務
 
-自家平台涵蓋 **LIDS**（身分與租戶權限）、**hPay**（支付交易）、**Abacus 算盤**（帳務與報表）、**Brain**（AI 服務治理）、**Aegis**（安全防護）。各系統的實作與整合驗證範圍分別說明，不以自家產品展示等同客戶成交案例。
+自家平台涵蓋 **統一登入與租戶權限（LIDS）**、**支付交易整合（hPay）**、**雲端帳務與財務報表（算盤／Abacus）**、**多模型 AI 接入與用量管理（Brain）**、**AI 敏感資料防護與安全檢查（Aegis）**。各系統的實作與整合驗證範圍分別說明，不以自家產品展示等同客戶成交案例。
 
 ## AI 的實際應用與部署
 
-- **分析應用**：[TrustForge Hermes](https://github.com/cancleeric/trustforge) 以 AWS Bedrock 驅動市場分析 Agent，整合多來源佐證、反方證據與可追溯報告；[架構與部署治理](https://github.com/cancleeric/trustforge/blob/main/docs/RELEASE-DEPLOY-GOVERNANCE.md)可供檢視實作方式與發布邊界。
-- **企業 AI 整合**：Brain 處理模型接入、路由與用量治理；Aegis 處理 AI 輸入的敏感資料檢查。結合 LIDS 身分與租戶權限，讓 AI 能力接入企業服務；各產品的整合驗證範圍分別說明。
+- **分析應用**：[可追溯來源的 AI 市場分析助理（TrustForge Hermes）](https://github.com/cancleeric/trustforge) 以 AWS Bedrock 驅動，整合多來源佐證、反方證據與可追溯報告；[架構與部署治理](https://github.com/cancleeric/trustforge/blob/main/docs/RELEASE-DEPLOY-GOVERNANCE.md)可供檢視實作方式與發布邊界。
+- **企業 AI 整合**：多模型服務平台（Brain）處理模型接入、路由與用量管理；敏感資料防護工具（Aegis）檢查送入 AI 的敏感資料。結合統一登入與租戶權限平台（LIDS），讓 AI 能力接入企業服務；各產品的整合驗證範圍分別說明。
 - **工程日常**：以 AI coding agents 協助需求拆解、開發與審查，搭配自動化品質關卡；由本人承擔架構決策與交付責任。
 - **部署與維運**：Docker、CI/CD、AWS／GCP Cloud Run；重視環境設定、權限邊界、失敗追蹤及部署後驗收。程式、部署文件與實際上線結果分別核對，不將單一模型呼叫成功當作產品已上線。
 
@@ -34,11 +34,11 @@ AI Agent & LLM Platforms · Multi-Tenant SaaS · Enterprise Modernization
 
 | 專案 | 內容與技術重點 |
 | --- | --- |
-| [TrustForge Hermes](https://github.com/cancleeric/trustforge) | AWS Bedrock 驅動的市場分析 AI Agent；多源佐證、反方證據與可追溯報告。 |
-| [SignSight](https://github.com/cancleeric/signsight) | PyTorch 交通標誌辨識 CNN，搭配 Grad-CAM 模型解釋。 |
-| [NanoGrad](https://github.com/cancleeric/nanograd) | 純 Python 反向自動微分與神經網路引擎。 |
-| [EdgeKit](https://github.com/cancleeric/edgekit) | NumPy 從零實作 Canny 邊緣偵測，不依賴 OpenCV。 |
-| [Drone Monitor](https://github.com/cancleeric/drone-monitor) | CI 建置失敗監控與 GitHub Issue 自動化。 |
+| [AI 市場分析與來源追溯（TrustForge Hermes）](https://github.com/cancleeric/trustforge) | AWS Bedrock 驅動的市場分析 AI Agent；多源佐證、反方證據與可追溯報告。 |
+| [交通標誌辨識與模型解釋（SignSight）](https://github.com/cancleeric/signsight) | PyTorch 交通標誌辨識 CNN，搭配 Grad-CAM 模型解釋。 |
+| [自動微分與神經網路引擎（NanoGrad）](https://github.com/cancleeric/nanograd) | 純 Python 反向自動微分與神經網路引擎。 |
+| [影像邊緣偵測工具（EdgeKit）](https://github.com/cancleeric/edgekit) | NumPy 從零實作 Canny 邊緣偵測，不依賴 OpenCV。 |
+| [建置失敗監控與工單自動化（Drone Monitor）](https://github.com/cancleeric/drone-monitor) | CI 建置失敗監控與 GitHub Issue 自動化。 |
 
 公開程式碼展示具體實作；更多商業系統案例請見[技術與交付實績](https://cancleeric.github.io/resume/design/index-light.html)。
 
